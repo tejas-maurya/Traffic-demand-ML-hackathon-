@@ -1,15 +1,4 @@
-"""
-Train a road-traffic demand regression model from train.csv.
 
-Usage:
-    pip install pandas scikit-learn joblib
-    python train.py
-    python train.py --data train.csv --target demand
-
-Outputs:
-    model.joblib       Trained preprocessing + regression pipeline
-    metrics.txt        Test-set evaluation metrics
-"""
 
 import argparse
 from pathlib import Path
